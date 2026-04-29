@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PromptPilot AI</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>PromptPilot AI</h1>
+
+        <textarea
+            id="inputText"
+            placeholder="Enter rough text here..."
+        ></textarea>
+
+        <select id="tone">
+            <option>Professional</option>
+            <option>Friendly</option>
+            <option>Corporate</option>
+            <option>Funny</option>
+        </select>
+
+        <button onclick="improvePrompt()">
+            Improve Prompt
+        </button>
+
+        <div id="loading">
+            Generating AI response...
+        </div>
+
+        <div id="output"></div>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
